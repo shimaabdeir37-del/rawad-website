@@ -450,3 +450,194 @@ object-fit:cover;
     border-radius: 8px;
     display: block;
 }
+/* RESPONSIVE ONLY */
+
+@media (max-width: 992px){
+
+  .container{
+    width:90%;
+  }
+
+  .hero-wrap,
+  .about-wrap,
+  .contact-box{
+    grid-template-columns:1fr !important;
+  }
+
+  .why-wrap,
+  .testimonial-content{
+    flex-direction:column !important;
+    gap:35px !important;
+  }
+
+  .why-text,
+  .why-img,
+  .testimonial-text,
+  .testimonial-image{
+    width:100% !important;
+  }
+
+  .cards3{
+    grid-template-columns:1fr !important;
+  }
+
+  .footer-container{
+    grid-template-columns:1fr !important;
+  }
+
+  .gallery-grid{
+    grid-template-columns:repeat(2,1fr) !important;
+    width:100% !important;
+  }
+
+  .gallery-grid img{
+    width:100% !important;
+    height:300px !important;
+  }
+}
+
+@media (max-width: 768px){
+
+  .navbar{
+    padding:18px 0;
+  }
+
+  .menu-btn{
+    display:block;
+  }
+
+  .nav-consult{
+    display:none;
+  }
+
+  .nav-links{
+    position:absolute;
+    top:75px;
+    right:0;
+    width:100%;
+    background:white;
+    display:none;
+    flex-direction:column;
+    gap:18px;
+    padding:24px;
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+  }
+
+  .nav-links.active{
+    display:flex;
+  }
+
+  .home-hero,
+  .why-section,
+  .testimonial,
+  .services-page,
+  .service-details,
+  .about-page,
+  .contact-page{
+    padding:45px 0 !important;
+  }
+
+  .hero-wrap{
+    grid-template-columns:1fr !important;
+    gap:30px !important;
+  }
+
+  .hero-img,
+  .hero-text{
+    order:unset !important;
+  }
+
+  .hero-img img,
+  .about-img img,
+  .contact-map img{
+    width:100% !important;
+    height:auto !important;
+  }
+
+  .hero-text h1,
+  .page-heading h1,
+  .page-heading h2,
+  .why-text h2,
+  .about-text h1,
+  .contact-form h1,
+  .newsletter h2,
+  .services-title,
+  .custom-title{
+    font-size:28px !important;
+    line-height:1.6 !important;
+    width:100% !important;
+  }
+
+  .hero-text span{
+    font-size:22px !important;
+  }
+
+  .hero-text p,
+  .why-text p,
+  .about-text p,
+  .testimonial-text p{
+    font-size:16px !important;
+  }
+
+  .services-buttons{
+    grid-template-columns:1fr !important;
+    gap:18px !important;
+  }
+
+  .services-buttons .wide{
+    grid-column:span 1 !important;
+  }
+
+  .services-buttons a{
+    font-size:18px !important;
+    padding:16px !important;
+  }
+
+  .gallery-grid{
+    grid-template-columns:1fr !important;
+    width:100% !important;
+    gap:20px !important;
+  }
+
+  .gallery-grid img{
+    width:100% !important;
+    height:auto !important;
+  }
+
+  .newsletter form{
+    flex-direction:column !important;
+    gap:10px !important;
+  }
+
+  .newsletter button{
+    padding:13px !important;
+  }
+
+  .contact-box{
+    padding:22px !important;
+  }
+
+  .footer{
+    padding:50px 0 !important;
+  }
+
+  .footer-icons a{
+    width:38px !important;
+    height:38px !important;
+  }
+
+  .footer-icons img{
+    width:22px !important;
+    height:22px !important;
+  }
+
+  .whatsapp-fixed{
+    left:18px !important;
+    bottom:18px !important;
+  }
+
+  .whatsapp-fixed img{
+    width:52px !important;
+    height:52px !important;
+  }
+}
